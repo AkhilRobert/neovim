@@ -1,6 +1,7 @@
 return {
     {
         "zbirenbaum/copilot.lua",
+        enabled = false,
         cmd = "Copilot",
         event = "InsertEnter",
         dependencies = {
@@ -30,6 +31,7 @@ return {
     },
     {
         "nickjvandyke/opencode.nvim",
+        enabled = false,
         version = "*",
         dependencies = {
             {

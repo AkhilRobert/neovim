@@ -51,7 +51,7 @@ return {
         { "ff", "<cmd>Telescope find_files<CR>" },
         { "fd", "<cmd>Telescope diagnostics<CR>" },
         { "fb", "<cmd>Telescope buffers<CR>" },
-        { "f/", "<cmd>Telescope live_grep<CR>" },
+        { "fg", "<cmd>Telescope live_grep<CR>" },
         { "f'", "<cmd>Telescope resume<CR>" },
     },
 }
